@@ -1,0 +1,18 @@
+{
+  "event": "messages.update",
+  "instance": "my-instance",
+  "data": {
+    "keyId": "ABC1234",
+    "remoteJid": "15550100002@s.whatsapp.net",
+    "fromMe": true,
+    "participant": null,
+    "status": "READ",
+    "instanceId": "249aad2e-68f9-464f-bc84-aca560c38f0e",
+    "messageId": "cm2abc"
+  },
+  "destination": "https://your-system.example/webhook",
+  "date_time": "2024-10-10T17:17:44.000Z",
+  "sender": "15550100001@s.whatsapp.net",
+  "server_url": "https://your-instance.com",
+  "apikey": "instance-api-key"
+}

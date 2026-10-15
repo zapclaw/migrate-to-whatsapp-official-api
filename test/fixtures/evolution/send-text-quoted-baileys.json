@@ -1,0 +1,12 @@
+{
+  "number": "5511999999999",
+  "text": "Yes, that works",
+  "quoted": {
+    "key": {
+      "id": "3EB0C05FF2D3A0068B2A2D"
+    },
+    "message": {
+      "conversation": "Can we meet at 3?"
+    }
+  }
+}

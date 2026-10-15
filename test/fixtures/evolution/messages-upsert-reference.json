@@ -1,0 +1,66 @@
+{
+  "event": "messages.upsert",
+  "instance": "my-instance",
+  "data": {
+    "key": {
+      "remoteJid": "15550100002@s.whatsapp.net",
+      "fromMe": false,
+      "id": "ABC1234",
+      "participant": null
+    },
+    "pushName": "Alex",
+    "status": "DELIVERY_ACK",
+    "message": {
+      "conversation": "Qual o seu nome?",
+      "imageMessage": {
+        "url": "",
+        "mimetype": "image/jpeg",
+        "caption": "",
+        "fileSha256": "",
+        "fileLength": 0,
+        "height": 0,
+        "width": 0,
+        "mediaKey": ""
+      },
+      "videoMessage": {
+        "url": "",
+        "mimetype": "video/mp4",
+        "caption": "",
+        "seconds": 0
+      },
+      "audioMessage": {
+        "url": "",
+        "mimetype": "audio/ogg; codecs=opus",
+        "seconds": 0,
+        "ptt": true
+      },
+      "documentMessage": {
+        "url": "",
+        "mimetype": "application/pdf",
+        "title": "",
+        "fileName": "file.pdf",
+        "caption": ""
+      },
+      "stickerMessage": {
+        "url": "",
+        "mimetype": "image/webp"
+      },
+      "mediaUrl": "https://files.evolution-api-pro.com/bucket/path/to/media/file.jpg",
+      "base64": ""
+    },
+    "contextInfo": {
+      "stanzaId": "ABC1233",
+      "participant": "5511912345678@s.whatsapp.net",
+      "quotedMessage": {}
+    },
+    "messageType": "conversation",
+    "messageTimestamp": 1728407293,
+    "instanceId": "249aad2e-68f9-464f-bc84-aca560c38f0e",
+    "source": "android"
+  },
+  "destination": "https://your-system.example/webhook",
+  "date_time": "2024-10-10T17:17:44.000Z",
+  "sender": "15550100001@s.whatsapp.net",
+  "server_url": "https://your-instance.com",
+  "apikey": "instance-api-key"
+}

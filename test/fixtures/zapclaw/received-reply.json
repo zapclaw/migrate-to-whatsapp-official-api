@@ -1,0 +1,23 @@
+{
+  "event": "message.received",
+  "timestamp": "2026-05-22T14:00:00.000Z",
+  "data": {
+    "from": "5511888888888",
+    "contact_name": "Maria Silva",
+    "message_id": "wamid.HBg...",
+    "type": "text",
+    "timestamp": "1747836000",
+    "text": {
+      "body": "Yes, that works for me"
+    },
+    "context": {
+      "from": "5511999999999",
+      "id": "wamid.HBgQUVO_THE_QUOTED_MESSAGE"
+    }
+  },
+  "account": {
+    "phone_number_id": "964283400112599",
+    "display_name": "My Business",
+    "display_phone_number": "+1 555 161-7409"
+  }
+}

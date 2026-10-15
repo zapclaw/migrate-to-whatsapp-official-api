@@ -1,0 +1,8 @@
+{
+  "number": "5511999999999",
+  "mediatype": "document",
+  "mimetype": "application/pdf",
+  "caption": "Your invoice",
+  "fileName": "invoice-1234.pdf",
+  "media": "https://example.com/invoice-1234.pdf"
+}

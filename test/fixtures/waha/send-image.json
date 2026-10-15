@@ -1,0 +1,10 @@
+{
+  "session": "default",
+  "chatId": "11111111111@c.us",
+  "file": {
+    "mimetype": "image/jpeg",
+    "url": "https://github.com/devlikeapro/waha/raw/core/examples/dev.likeapro.jpg",
+    "filename": "filename.jpeg"
+  },
+  "caption": "string"
+}

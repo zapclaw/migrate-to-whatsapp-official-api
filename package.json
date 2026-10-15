@@ -1,0 +1,32 @@
+{
+  "name": "migrate-to-whatsapp-official-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Move a WhatsApp automation from Evolution API, Z-API or WAHA to Meta's WhatsApp Cloud API through ZapClaw: field mapping, converters and a small shim.",
+  "license": "MIT",
+  "main": "src/index.js",
+  "files": [
+    "src"
+  ],
+  "homepage": "https://zapclaw.app/?utm_source=github&utm_medium=referral&utm_campaign=migrate-to-whatsapp-official-api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zapclaw/migrate-to-whatsapp-official-api.git"
+  },
+  "keywords": [
+    "whatsapp",
+    "whatsapp-cloud-api",
+    "evolution-api",
+    "z-api",
+    "waha",
+    "migration",
+    "coexistence",
+    "zapclaw"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

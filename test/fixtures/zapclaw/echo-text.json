@@ -1,0 +1,19 @@
+{
+  "event": "message.echo",
+  "timestamp": "2026-10-12T14:00:00.000Z",
+  "data": {
+    "to": "5511888888888",
+    "user_id": "BR.1A2B3C4D5E6F7G8H9I0J",
+    "message_id": "wamid.HBg...",
+    "type": "text",
+    "timestamp": "1760277600",
+    "text": {
+      "body": "Hi! Here is your quote."
+    }
+  },
+  "account": {
+    "phone_number_id": "964283400112599",
+    "display_name": "My Business",
+    "display_phone_number": "+1 555 161-7409"
+  }
+}

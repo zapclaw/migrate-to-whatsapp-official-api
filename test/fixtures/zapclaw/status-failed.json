@@ -1,0 +1,19 @@
+{
+  "event": "message.status",
+  "timestamp": "2026-05-21T14:00:05.000Z",
+  "data": {
+    "message_id": "wamid.HBg...",
+    "status": "failed",
+    "recipient_id": "5511888888888",
+    "timestamp": "1747836005",
+    "errors": [
+      {
+        "code": 131047,
+        "title": "Re-engagement message"
+      }
+    ]
+  },
+  "account": {
+    "phone_number_id": "964283400112599"
+  }
+}

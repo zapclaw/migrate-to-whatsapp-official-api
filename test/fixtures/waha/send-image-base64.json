@@ -1,0 +1,10 @@
+{
+  "session": "default",
+  "chatId": "11111111111@c.us",
+  "file": {
+    "mimetype": "image/jpeg",
+    "filename": "filename.jpeg",
+    "data": "/9j/4AAQSkZJRgABAQAAAQABAAD/4gIoSUNDX1BST0ZJTEUAAQEAAAIYAAAAAAQwAABtbnRy"
+  },
+  "caption": "string"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "evt_1111111111111111111111111111",
+  "timestamp": 1741249702485,
+  "event": "message",
+  "session": "default",
+  "metadata": {
+    "user.id": "123",
+    "user.email": "email@example.com"
+  },
+  "me": {
+    "id": "71111111111@c.us",
+    "pushName": "~"
+  },
+  "payload": {},
+  "environment": {
+    "tier": "CORE",
+    "version": "2023.10.12"
+  },
+  "engine": "WEBJS"
+}

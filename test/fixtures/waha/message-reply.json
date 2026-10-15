@@ -1,0 +1,23 @@
+{
+  "event": "message",
+  "session": "default",
+  "payload": {
+    "id": "true_11111111111@c.us_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "timestamp": 1667561485,
+    "from": "11111111111@c.us",
+    "body": "Yes!",
+    "replyTo": {
+      "id": "false_22222222@c.us_AAAAAAAAAAAAAAAAAAA",
+      "participant": "22222222222@c.us",
+      "body": "Check this out!",
+      "hasMedia": true,
+      "media": {
+        "url": "http://localhost:3000/api/files/false_22222222@c.us_AAAAAAAAAAAAAAAAAAA.jpg",
+        "mimetype": "image/jpeg",
+        "filename": null,
+        "error": null
+      },
+      "_data": {}
+    }
+  }
+}

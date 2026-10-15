@@ -1,0 +1,21 @@
+{
+  "event": "account.account_update",
+  "field": "account_update",
+  "timestamp": "2026-10-13T14:00:00.000Z",
+  "data": {
+    "event": "PARTNER_REMOVED",
+    "waba_info": {
+      "waba_id": "980198427658004",
+      "owner_business_id": "2329417887457253"
+    },
+    "disconnection_info": {
+      "reason": "PRIMARY_INACTIVITY",
+      "initiated_by": "SYSTEM"
+    }
+  },
+  "account": {
+    "phone_number_id": "964283400112599",
+    "display_name": "My Business",
+    "display_phone_number": "+1 555 161-7409"
+  }
+}

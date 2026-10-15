@@ -1,0 +1,12 @@
+{
+  "session": "default",
+  "chatId": "11111111111@c.us",
+  "caption": "Watch this video!",
+  "asNote": false,
+  "file": {
+    "mimetype": "video/mp4",
+    "filename": "video.mp4",
+    "url": "https://github.com/devlikeapro/waha/raw/core/examples/video.mp4"
+  },
+  "convert": false
+}

@@ -1,0 +1,16 @@
+{
+  "number": "5511999999999",
+  "name": "order_update",
+  "language": "en_US",
+  "components": [
+    {
+      "type": "body",
+      "parameters": [
+        {
+          "type": "text",
+          "text": "1234"
+        }
+      ]
+    }
+  ]
+}
