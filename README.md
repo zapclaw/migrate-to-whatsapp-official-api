@@ -12,6 +12,9 @@ the WhatsApp Business app on the phone with Coexistence. This repository gives y
   written for that product reads.
 - **A shim** that sits between your flow and ZapClaw, so the flow can keep its calls while
   you rewrite it at your own pace.
+- **[keep-evolution-api](keep-evolution-api/)**: or keep Evolution API itself and switch only
+  its WhatsApp Business channel to the official API, with the environment lines, the instance
+  body and a reverse proxy that protects its webhook.
 
 **[Start free][register]** · [Migration guides](#migration-guides) · [Pricing][pricing] ·
 [Português](README.pt-BR.md) · [Español](README.es.md)

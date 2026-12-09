@@ -1,0 +1,8 @@
+{
+  "instanceName": "my-instance",
+  "integration": "WHATSAPP-BUSINESS",
+  "qrcode": false,
+  "number": "PHONE_NUMBER_ID",
+  "businessId": "WABA_ID",
+  "token": "ZAPCLAW_API_KEY"
+}

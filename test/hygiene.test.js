@@ -7,6 +7,9 @@ const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
 const UTM = 'utm_source=github&utm_medium=referral&utm_campaign=migrate-to-whatsapp-official-api';
+// The keep-evolution-api folder is an asset of its own, counted apart.
+const KEEP_EVOLUTION = 'keep-evolution-api';
+const UTM_KEEP_EVOLUTION = 'utm_source=github&utm_medium=referral&utm_campaign=evolution-channel';
 
 const files = (dir) =>
   fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -15,8 +18,11 @@ const files = (dir) =>
     return entry.isDirectory() ? files(full) : [full];
   });
 
-const textFiles = files(ROOT).filter((f) => /\.(md|js|json)$|LICENSE$|\.git(ignore|attributes)$/.test(f));
+const textFiles = files(ROOT).filter((f) => /\.(md|js|json|env|conf)$|LICENSE$|Caddyfile$|\.git(ignore|attributes)$/.test(f));
 const rel = (f) => path.relative(ROOT, f);
+// Configuration files whose comments start with #.
+const hashComments = (f) => /\.(env|conf)$|Caddyfile$/.test(f);
+const utmFor = (f) => (rel(f).split(path.sep)[0] === KEEP_EVOLUTION ? UTM_KEEP_EVOLUTION : UTM);
 // Built from code points so this file itself holds neither character.
 const DASHES = new RegExp('[' + String.fromCharCode(0x2013, 0x2014) + ']');
 
@@ -34,7 +40,9 @@ test('no spaced hyphen standing in for a dash in prose or comments', () => {
       .split('\n')
       .forEach((line, i) => {
         if (file.endsWith('.md') && line.trim().startsWith('```')) inFence = !inFence;
-        const isProse = file.endsWith('.md') ? !inFence : /^\s*(\/\/|\*|\/\*)/.test(line);
+        const isProse = file.endsWith('.md')
+          ? !inFence
+          : hashComments(file) ? /^\s*#/.test(line) : /^\s*(\/\/|\*|\/\*)/.test(line);
         if (!isProse) return;
         const body = line.replace(/^\s*(?:[-*]|\d+\.)\s+/, '').replace(/`[^`]*`/g, '');
         assert.ok(!/\S - \S/.test(body), `${rel(file)}:${i + 1} has a spaced hyphen`);
@@ -46,7 +54,7 @@ test('every link to the ZapClaw site carries the GitHub UTM tags', () => {
   for (const file of textFiles) {
     const links = fs.readFileSync(file, 'utf8').match(/https:\/\/(?:app\.)?zapclaw\.app[^\s)\]"'<>`]*/g) || [];
     for (const link of links) {
-      assert.ok(link.includes(UTM), `${rel(file)}: ${link} lacks the UTM tags`);
+      assert.ok(link.includes(utmFor(file)), `${rel(file)}: ${link} lacks the UTM tags`);
     }
   }
 });

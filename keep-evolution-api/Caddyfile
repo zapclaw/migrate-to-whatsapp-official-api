@@ -1,0 +1,23 @@
+# Evolution API behind Caddy, with its webhook address protected.
+# Evolution does not check X-Hub-Signature-256, so the webhook is reachable
+# only under a long random segment, and the bare /webhook/meta stays closed.
+# Replace CHANGE_ME_LONG_RANDOM with the output of: openssl rand -hex 24
+# Give ZapClaw: https://evolution.example.com/CHANGE_ME_LONG_RANDOM/webhook/meta
+# Replace 127.0.0.1:8080 with Evolution's own address.
+
+evolution.example.com {
+	# Caddy tries these handle blocks from the longest path down: the first
+	# one that matches wins.
+	handle /CHANGE_ME_LONG_RANDOM/webhook/meta {
+		uri strip_prefix /CHANGE_ME_LONG_RANDOM
+		reverse_proxy 127.0.0.1:8080
+	}
+
+	handle /webhook/meta* {
+		respond 404
+	}
+
+	handle {
+		reverse_proxy 127.0.0.1:8080
+	}
+}

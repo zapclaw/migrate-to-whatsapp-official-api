@@ -12,6 +12,9 @@ no app WhatsApp Business do celular com a Coexistência. Este repositório traz:
   ZapClaw nos campos que um fluxo escrito para aquele produto lê.
 - **Um shim** que fica entre o seu fluxo e o ZapClaw, para o fluxo manter as chamadas
   enquanto você reescreve no seu ritmo.
+- **[keep-evolution-api](keep-evolution-api/README.pt-BR.md)**: ou mantenha a própria Evolution
+  API e troque só o canal WhatsApp Business dela para a API oficial, com as linhas de ambiente,
+  o corpo da instância e um proxy reverso que protege o webhook.
 
 **[Comece grátis][register]** · [Guias de migração](#guias-de-migração) · [Preços][pricing] ·
 [English](README.md) · [Español](README.es.md)
